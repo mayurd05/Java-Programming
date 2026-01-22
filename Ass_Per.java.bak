@@ -1,0 +1,15 @@
+class Per 
+{
+	public static void main(String[] args) 
+	{
+		int S1=80;
+		int S2=77;
+		int S3=56;
+		int S4=78;
+		int S5=89;
+		int total_marks=S1+S2+S3+S4+S5;
+		float per=(float)total_marks/500*100;
+
+		System.out.println("Percentage Of the 5 Subjects:= "+per);
+	}
+}
